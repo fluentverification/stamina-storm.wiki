@@ -42,7 +42,7 @@ sudo rm /usr/local/bin/MoreOptions.py
 
 ![image](https://user-images.githubusercontent.com/57412412/170106290-6da443fb-8d2a-44e3-9609-0ca52a9aea57.png)
 
-1. Reduction factor (&kappa)
+1. Reduction factor (&kappa;)
 2. Kappa reduction factor (r<sub>&kappa;</sub>)
 3. Approximation factor
 4. Required maximal probability window for STAMINA to terminate
