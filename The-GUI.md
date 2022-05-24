@@ -25,4 +25,15 @@ sudo rm /usr/local/bin/MoreOptions.py
 
 ## Usage
 
+### The main GUI
+
 ![image](https://user-images.githubusercontent.com/57412412/170100881-0d308196-e5eb-45c4-8c84-684b3ec76df2.png)
+
+1. Model/Modules file. The file which contains the modules which in their entirety, describe the PRISM model.
+2. Properties file: The file with the list of CSL properties to use
+3. Undefined constants: PRISM allows you to specify constants at runtime, and therefore STAMINA/JAVA does as well
+4. The file to export the output of STAMINA to.
+5. The choice of whether to use STAMINA/STORM or STAMINA/PRISM
+6. The output window where STAMINA will dump log and results.
+7. Opens the "More Options" window
+8. Analyzes the model
