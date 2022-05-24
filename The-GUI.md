@@ -21,3 +21,8 @@ This can be uninstalled using:
 sudo rm /usr/local/bin/xstamina
 sudo rm /usr/local/bin/MoreOptions.py
 ```
+
+
+## Usage
+
+![image](https://user-images.githubusercontent.com/57412412/170100881-0d308196-e5eb-45c4-8c84-684b3ec76df2.png)
