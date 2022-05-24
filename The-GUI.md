@@ -37,3 +37,20 @@ sudo rm /usr/local/bin/MoreOptions.py
 6. The output window where STAMINA will dump log and results.
 7. Opens the "More Options" window
 8. Analyzes the model
+
+### The "More Options" Dialog
+
+![image](https://user-images.githubusercontent.com/57412412/170106290-6da443fb-8d2a-44e3-9609-0ca52a9aea57.png)
+
+1. Reduction factor (&kappa)
+2. Kappa reduction factor (r<sub>&kappa;</sub>)
+3. Approximation factor
+4. Required maximal probability window for STAMINA to terminate
+5. The maximum number of refinement iterations
+6. Will there be property refinement?
+7. Export the modified model file with the `Absorbing` module (generally used for debugging and proof)
+8. Export the modified CSL properties (generally used for debugging and proof)
+9. Use rank transitions
+10-14. Method to use
+15. Set defaults
+16. Finish (checks validity of options)
