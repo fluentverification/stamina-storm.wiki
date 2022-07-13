@@ -1,0 +1,1 @@
+Under the `multithreading` branch, we are working on an asynchronous exploration algorithm which allows multiple threads to work on the state space without mutexes on each state.
